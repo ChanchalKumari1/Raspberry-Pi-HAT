@@ -45,7 +45,7 @@ The board is designed to plug directly onto the Raspberry Pi GPIO header, making
 | SCK       | GPIO11                |
 | MOSI      | GPIO10                |
 | MISO      | GPIO9                 |
-| RST       | GPIO25 *(modifiable)* |
+| RST       | GPIO12                |
 | 3.3V      | 3.3V                  |
 | GND       | GND                   |
 
