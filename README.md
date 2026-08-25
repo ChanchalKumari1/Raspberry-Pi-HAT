@@ -131,4 +131,5 @@ This project is a Raspberry Pi HAT designed around the RC522 RFID reader module.
 * BOM
 ---
 
+This project is also useful for [Raspberry Pi developers](https://digitalmonk.biz/hire-raspberry-pi-developer/) working on RFID, IoT, automation, and embedded hardware projects.
 
